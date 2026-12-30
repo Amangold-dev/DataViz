@@ -1,5 +1,5 @@
 # DataViz Dashboard
-Python 3.11 or 3.12 recommended. Open this folder in VS Code.
+Python 3.11 to 3.13 is supported. Open this folder in VS Code.
 
 Windows PowerShell:
 ```
