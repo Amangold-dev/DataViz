@@ -1,0 +1,9 @@
+Month,Category,Sales,Profit,Quantity,Region
+Jan,Electronics,45000,9000,25,South
+Feb,Clothing,28000,5600,40,North
+Mar,Books,16000,3200,80,East
+Apr,Furniture,35000,7000,15,West
+May,Electronics,52000,10400,30,South
+Jun,Clothing,31000,6200,45,North
+Jul,Books,19000,3800,95,East
+Aug,Furniture,39000,7800,18,West
